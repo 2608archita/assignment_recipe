@@ -1,0 +1,837 @@
+<!-- CREATE A WEBPAGE USING HTML & CSS OR BOOTSTRAP
+             1. TRIBUTE PAGE  OR   2. RECIPE CARD -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recipe Card</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="https://img.freepik.com/premium-vector/food-bakery-label-logo-with-ribbon-chef-character-homemade-cute-character-chibi-kawaii_380474-538.jpg">
+  </head>
+  <body>
+    <div class="site-container">
+      <div class="site-header">
+        <div class="icon">
+          <img
+            src="https://img.freepik.com/premium-vector/food-bakery-label-logo-with-ribbon-chef-character-homemade-cute-character-chibi-kawaii_380474-538.jpg"
+            alt="Recipe Image"
+          />
+        </div>
+        <div class="title">
+          Edible Edge
+        </div>
+      </div>
+      <div class="main-content">
+        <section>
+          <div class="r-title">
+            <h1 class="card-title">Dessert</h1>
+          </div>
+          <div class="r-card">
+            <h2>Homemade Strawberry Shortcake</h2>
+            <div class="img">
+              <img
+                src="data:image/jpeg;base64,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"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Cake Ingredients</h3>
+              <ul>
+                <li>
+                  <input type="checkbox" /> 1 ½ cups fresh strawberries (pureed
+                  or reduced)
+                </li>
+                <li><input type="checkbox" /> 2 ½ cups all-purpose flour</li>
+                <li><input type="checkbox" /> 2 ½ tsp baking powder</li>
+                <li><input type="checkbox" /> ½ tsp baking soda</li>
+                <li><input type="checkbox" /> ½ tsp salt</li>
+                <li>
+                  <input type="checkbox" /> ½ cup unsalted butter (softened)
+                </li>
+                <li><input type="checkbox" /> 1 ¾ cups granulated sugar</li>
+                <li><input type="checkbox" /> ⅓ cup vegetable oil</li>
+                <li><input type="checkbox" /> 4 large eggs</li>
+                <li><input type="checkbox" /> 2 tsp vanilla extract</li>
+                <li>
+                  <input type="checkbox" /> ½ cup sour cream or buttermilk
+                </li>
+                <li>
+                  <input type="checkbox" /> Pink/red food coloring (optional)
+                </li>
+              </ul>
+              <h3>Frosting Ingredients</h3>
+              <ul>
+                <li>
+                  <input type="checkbox" /> 1 cup unsalted butter (softened)
+                </li>
+                <li><input type="checkbox" /> 4 cups powdered sugar</li>
+                <li>
+                  <input type="checkbox" /> ½ cup strawberry puree or 3 tbsp
+                  freeze-dried strawberry powder
+                </li>
+                <li><input type="checkbox" /> 1 tsp vanilla extract</li>
+                <li><input type="checkbox" /> Pinch of salt</li>
+                <li>
+                  <input type="checkbox" /> 2–4 tbsp heavy cream or milk (adjust
+                  for consistency)
+                </li>
+              </ul>
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Preheat oven to 350°F (175°C). Grease and flour two 9-inch
+                  round cake pans or line with parchment paper.
+                </li>
+                <li>
+                  Puree the strawberries in a blender or food processor. For
+                  stronger flavor, reduce the puree in a saucepan until
+                  thickened, then let cool.
+                </li>
+                <li>
+                  In a medium bowl, whisk together flour, baking powder, baking
+                  soda, and salt. Set aside.
+                </li>
+                <li>
+                  In a large bowl, beat butter and sugar until light and fluffy.
+                  Add vegetable oil and mix again.
+                </li>
+                <li>
+                  Add eggs one at a time, mixing well after each addition. Stir
+                  in vanilla extract.
+                </li>
+                <li>Mix in the strawberry puree until combined.</li>
+                <li>
+                  Alternate adding dry ingredients and sour cream (or
+                  buttermilk), starting and ending with dry. Mix gently to avoid
+                  overmixing.
+                </li>
+                <li>
+                  Optional: Add a few drops of food coloring for a brighter pink
+                  color.
+                </li>
+                <li>Divide batter evenly between cake pans.</li>
+                <li>
+                  Bake 25–30 minutes, or until a toothpick inserted in the
+                  center comes out clean.
+                </li>
+                <li>
+                  Cool in pans for 10 minutes, then remove and let cakes cool
+                  completely on a wire rack.
+                </li>
+                <li>For the frosting: Beat butter until smooth and creamy.</li>
+                <li>
+                  Add powdered sugar one cup at a time, mixing on low at first,
+                  then beating until fluffy.
+                </li>
+                <li>
+                  Mix in strawberry puree (or freeze-dried strawberry powder),
+                  vanilla, and a pinch of salt.
+                </li>
+                <li>
+                  Add heavy cream or milk, 1 tablespoon at a time, until
+                  frosting reaches spreadable consistency.
+                </li>
+                <li>
+                  Frost the cooled cake layers — between layers and all around
+                  the outside.
+                </li>
+              </ol>
+              <h3>Notes</h3>
+              <ol>
+                <li>
+                  <strong>Flour:</strong> Use cold flour for biscuits. Chill in
+                  freezer for 30 minutes before starting.
+                </li>
+                <li>
+                  <strong>Baking Powder:</strong> Choose aluminum-free baking
+                  powder to avoid aftertaste. (Clabber Girl works fine despite
+                  listing aluminum).
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Pistachio Drop Cookies</h2>
+            <div class="img">
+              <img
+                src="https://sallysbakingaddiction.com/wp-content/uploads/2019/01/pistachio-cookies-3.jpg"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Cookie Ingredients</h3>
+              <ul>
+                <li>
+                  <input type="checkbox" /> 1 cup unsalted butter (softened)
+                </li>
+                <li><input type="checkbox" /> ¾ cup granulated sugar</li>
+                <li>
+                  <input type="checkbox" /> ½ cup packed light brown sugar
+                </li>
+                <li><input type="checkbox" /> 2 large eggs</li>
+                <li><input type="checkbox" /> 2 tsp vanilla extract</li>
+                <li><input type="checkbox" /> 2 ¼ cups all-purpose flour</li>
+                <li><input type="checkbox" /> 1 tsp baking soda</li>
+                <li><input type="checkbox" /> ½ tsp baking powder</li>
+                <li><input type="checkbox" /> ½ tsp salt</li>
+                <li>
+                  <input type="checkbox" /> 1 cup shelled pistachios (coarsely
+                  chopped)
+                </li>
+                <li>
+                  <input type="checkbox" /> 1 cup white chocolate chips
+                  (optional)
+                </li>
+              </ul>
+
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Preheat your oven to 350°F (175°C). Prepare 2 baking sheets by
+                  lining them with parchment paper or lightly greasing them with
+                  butter or non-stick spray.
+                </li>
+                <li>
+                  In a large mixing bowl, combine the softened butter,
+                  granulated sugar, and brown sugar. Beat with a hand mixer or
+                  stand mixer on medium speed until the mixture becomes creamy
+                  and light in texture (about 2–3 minutes).
+                </li>
+                <li>
+                  Add the eggs one at a time, beating well after each addition
+                  to ensure they are fully incorporated. Stir in the vanilla
+                  extract for flavor.
+                </li>
+                <li>
+                  In a separate medium bowl, whisk together the all-purpose
+                  flour, baking soda, baking powder, and salt until evenly
+                  combined. This step ensures the leavening agents are
+                  distributed throughout the flour.
+                </li>
+                <li>
+                  Gradually add the dry ingredients into the wet mixture in two
+                  or three parts, mixing slowly until the dough begins to form.
+                  Be careful not to overmix, as this can make the cookies dense.
+                </li>
+                <li>
+                  Gently fold in the chopped pistachios and white chocolate
+                  chips (if using) with a spatula until evenly distributed
+                  throughout the dough.
+                </li>
+                <li>
+                  Using a tablespoon or small cookie scoop, drop rounded
+                  portions of dough onto the prepared baking sheets, leaving
+                  about 2 inches of space between each cookie to allow spreading
+                  while baking.
+                </li>
+                <li>
+                  Place the baking sheets in the preheated oven and bake for
+                  10–12 minutes, or until the edges of the cookies turn golden
+                  brown while the centers remain slightly soft.
+                </li>
+                <li>
+                  Remove the cookies from the oven and allow them to cool on the
+                  baking sheet for about 5 minutes. This helps them firm up and
+                  makes them easier to transfer.
+                </li>
+                <li>
+                  Carefully transfer the cookies to a wire cooling rack and let
+                  them cool completely. This step prevents soggy bottoms and
+                  helps the cookies develop their final texture.
+                </li>
+                <li>
+                  Once cooled, serve the pistachio drop cookies immediately or
+                  store them in an airtight container at room temperature for up
+                  to 5 days.
+                </li>
+              </ol>
+
+              <h3>Notes</h3>
+              <ol>
+                <li>
+                  <strong>Freezing Instructions:</strong>
+                  <ul>
+                    <li>
+                      Baked cookies (with/without icing) → Freeze up to 3
+                      months; thaw in fridge or at room temperature.
+                    </li>
+                    <li>
+                      Cookie dough/dough balls → Freeze up to 3 months; thaw in
+                      fridge, then bring to room temperature before baking.
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Special Tools:</strong> Electric mixer, food
+                  processor, baking sheet, silicone mat/parchment, cooling rack,
+                  whisk, optional green gel food coloring, light/stainless
+                  skillet.
+                </li>
+                <li>
+                  <strong>Ingredients Notes:</strong>
+                  <ul>
+                    <li>
+                      Use confectioners’ sugar (not granulated) to avoid
+                      over-spreading and grainy texture.
+                    </li>
+                    <li>
+                      Icing color depends on butter: lighter brown butter =
+                      lighter icing.
+                    </li>
+                    <li>Heavy cream makes icing creamier and whiter.</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Chocolate Peanut Butter No-Bake Cookies</h2>
+            <div class="img">
+              <img
+                src="https://more.ctv.ca/content/dam/ctv/uploadImg/2022/1/10/113739_MMIE-14-4-nobakecookies.jpg"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Cookie Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> ½ cup unsalted butter</li>
+                <li><input type="checkbox" /> 2 cups granulated sugar</li>
+                <li><input type="checkbox" /> ½ cup milk</li>
+                <li>
+                  <input type="checkbox" /> ¼ cup unsweetened cocoa powder
+                </li>
+                <li><input type="checkbox" /> ½ cup creamy peanut butter</li>
+                <li><input type="checkbox" /> 2 tsp vanilla extract</li>
+                <li><input type="checkbox" /> 3 cups quick-cooking oats</li>
+                <li><input type="checkbox" /> Pinch of salt</li>
+              </ul>
+
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Prepare two baking sheets by lining them with parchment paper
+                  or wax paper. This is where you will drop the cookies later.
+                </li>
+                <li>
+                  In a medium saucepan, add butter, granulated sugar, milk, and
+                  cocoa powder.
+                </li>
+                <li>
+                  Place the saucepan over medium heat, stirring constantly until
+                  the butter melts and the sugar dissolves.
+                </li>
+                <li>
+                  Once everything is melted, bring the mixture to a rolling boil
+                  and let it boil for exactly 1 minute without stirring. This
+                  step is crucial for proper cookie setting.
+                </li>
+                <li>
+                  Remove the saucepan from heat immediately after 1 minute to
+                  prevent overcooking and a grainy texture.
+                </li>
+                <li>
+                  Quickly stir in the creamy peanut butter until it is
+                  completely melted and blended into the hot chocolate mixture.
+                </li>
+                <li>
+                  Add vanilla extract and a pinch of salt, stirring to combine.
+                </li>
+                <li>
+                  Fold in the quick-cooking oats, mixing until the oats are
+                  fully coated and the mixture thickens.
+                </li>
+                <li>
+                  Using a spoon or cookie scoop, drop portions of the mixture
+                  onto the prepared baking sheets. Work quickly before the
+                  mixture hardens.
+                </li>
+                <li>
+                  Flatten the tops slightly with the back of the spoon if you
+                  want a more cookie-like shape.
+                </li>
+                <li>
+                  Let the cookies sit at room temperature for 20–30 minutes, or
+                  until firm and set. You can also place them in the
+                  refrigerator for faster setting.
+                </li>
+                <li>
+                  Check one cookie after cooling — it should peel easily off the
+                  parchment without sticking. If still sticky, allow them to sit
+                  longer.
+                </li>
+                <li>
+                  Once set, transfer cookies to an airtight container for
+                  storage. Keep at room temperature for up to 5 days or
+                  refrigerate for up to 2 weeks.
+                </li>
+                <li>
+                  Serve chilled or at room temperature and enjoy your rich,
+                  chewy no-bake cookies!
+                </li>
+              </ol>
+              <h3>Notes</h3>
+              <ol>
+                <li>
+                  <strong>Freezing Instructions:</strong> Freeze no-bake cookies
+                  (once set) for up to 3 months. Thaw overnight in the fridge.
+                </li>
+                <li>
+                  <strong>Special Tools:</strong> Saucepan, whisk, rubber
+                  spatula, baking sheets, silicone mat/parchment.
+                </li>
+                <li>
+                  <strong>Butter Substitute:</strong> Coconut oil can replace
+                  butter (solidifies when cold).
+                </li>
+                <li>
+                  <strong>Peanut Butter Notes:</strong> Best with non-natural
+                  peanut butter (e.g., Jif, Skippy). If using natural, stir well
+                  and let oat mixture rest 10 mins to thicken.
+                </li>
+                <li>
+                  <strong>Nut-Free Option:</strong> Use sunflower seed butter or
+                  Biscoff spread.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="r-title">
+            <h1 class="card-title">Continental</h1>
+          </div>
+          <div class="r-card">
+            <h2>Spaghetti In Creamy Tomato Sauce</h2>
+            <div class="img">
+              <img
+                src="https://www.archanaskitchen.com/_next/image?url=https%3A%2F%2Fimages.archanaskitchen.com%2Fimages%2Frecipes%2Fworld-recipes%2Fpasta-recipes%2FSpaghetti_Pasta_Recipe_In_Creamy_Tomato_Sauce_Kids_Recipes_Made_With_Del_Monte_3_d6522012db.jpg&w=1920&q=90"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 12 oz (340 g) spaghetti</li>
+                <li><input type="checkbox" /> 2 tbsp olive oil</li>
+                <li>
+                  <input type="checkbox" /> 1 small onion (finely chopped)
+                </li>
+                <li><input type="checkbox" /> 3 garlic cloves (minced)</li>
+                <li>
+                  <input type="checkbox" /> 1 can (15 oz) crushed tomatoes
+                </li>
+                <li><input type="checkbox" /> 2 tbsp tomato paste</li>
+                <li><input type="checkbox" /> 1 tsp dried oregano</li>
+                <li>
+                  <input type="checkbox" /> ½ tsp red chili flakes (optional)
+                </li>
+                <li><input type="checkbox" /> ½ cup heavy cream</li>
+                <li><input type="checkbox" /> ½ cup grated Parmesan cheese</li>
+                <li><input type="checkbox" /> 2 tbsp fresh basil (chopped)</li>
+                <li><input type="checkbox" /> Salt and pepper to taste</li>
+              </ul>
+
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Bring a large pot of salted water to a boil and cook the
+                  spaghetti according to package directions until al dente.
+                  Reserve ½ cup of pasta water before draining. Set aside.
+                </li>
+                <li>In a large skillet, heat olive oil over medium heat.</li>
+                <li>
+                  Add the finely chopped onion and sauté for 3–4 minutes until
+                  soft and translucent.
+                </li>
+                <li>
+                  Stir in the minced garlic and cook for 1 minute until
+                  fragrant, being careful not to burn it.
+                </li>
+                <li>
+                  Add the crushed tomatoes and tomato paste, stirring to combine
+                  into a smooth sauce base.
+                </li>
+                <li>
+                  Season with dried oregano, red chili flakes (if using), salt,
+                  and pepper. Simmer for 8–10 minutes to allow the flavors to
+                  develop.
+                </li>
+                <li>
+                  Lower the heat and stir in the heavy cream, mixing until the
+                  sauce turns creamy and smooth.
+                </li>
+                <li>
+                  Add the grated Parmesan cheese and stir until melted into the
+                  sauce.
+                </li>
+                <li>
+                  If the sauce is too thick, add a splash of the reserved pasta
+                  water to loosen it to your desired consistency.
+                </li>
+                <li>
+                  Add the cooked spaghetti to the skillet and toss gently to
+                  coat the pasta evenly in the creamy tomato sauce.
+                </li>
+                <li>
+                  Cook together for 2–3 minutes, letting the pasta absorb some
+                  of the sauce.
+                </li>
+                <li>
+                  Sprinkle in freshly chopped basil and stir just before
+                  serving.
+                </li>
+                <li>
+                  Taste and adjust seasoning with more salt, pepper, or Parmesan
+                  as needed.
+                </li>
+                <li>
+                  Serve hot, garnished with extra basil and Parmesan on top if
+                  desired.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Beetroot and Carrot Veg balls with sautéed leek</h2>
+            <div class="img">
+              <img
+                src="https://www.archanaskitchen.com/_next/image?url=https%3A%2F%2Fimages.archanaskitchen.com%2Fimages%2Frecipes%2Fworld-recipes%2Fcontinental-food-recipes%2FGinger_and_Carrot_Veg_balls_with_sauted_leek_Recipe_e4bddd9c03.jpg&w=1920&q=90"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Veg Ball Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 1 cup grated beetroot</li>
+                <li><input type="checkbox" /> 1 cup grated carrot</li>
+                <li>
+                  <input type="checkbox" /> 1 small boiled potato (mashed)
+                </li>
+                <li><input type="checkbox" /> 2 tbsp bread crumbs</li>
+                <li><input type="checkbox" /> 2 tbsp corn flour</li>
+                <li>
+                  <input type="checkbox" /> 2 green chilies (finely chopped)
+                </li>
+                <li><input type="checkbox" /> 1 tbsp ginger-garlic paste</li>
+                <li>
+                  <input type="checkbox" /> 2 tbsp fresh coriander leaves
+                  (chopped)
+                </li>
+                <li><input type="checkbox" /> 1 tsp cumin powder</li>
+                <li><input type="checkbox" /> 1 tsp garam masala</li>
+                <li><input type="checkbox" /> ½ tsp red chili powder</li>
+                <li><input type="checkbox" /> Salt to taste</li>
+                <li><input type="checkbox" /> Oil for frying</li>
+              </ul>
+
+              <h3>Sautéed Leek Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 1 cup leek (thinly sliced)</li>
+                <li><input type="checkbox" /> 1 tbsp olive oil or butter</li>
+                <li><input type="checkbox" /> 1 garlic clove (minced)</li>
+                <li>
+                  <input type="checkbox" /> Salt and black pepper to taste
+                </li>
+              </ul>
+
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Wash and peel the beetroot and carrots, then grate them
+                  finely.
+                </li>
+                <li>Boil one small potato, peel, and mash it until smooth.</li>
+                <li>
+                  In a mixing bowl, combine beetroot, carrot, and mashed potato.
+                </li>
+                <li>
+                  Add green chilies, ginger-garlic paste, chopped coriander, and
+                  all dry spices.
+                </li>
+                <li>Mix in bread crumbs and corn flour to bind the mixture.</li>
+                <li>
+                  Season with salt and knead until everything comes together.
+                </li>
+                <li>Shape the mixture into small round balls of equal size.</li>
+                <li>Heat oil in a deep frying pan over medium flame.</li>
+                <li>
+                  Fry the veg balls in batches until golden brown and crisp,
+                  then drain on paper towels.
+                </li>
+                <li>
+                  For the sautéed leek, heat olive oil or butter in a separate
+                  pan.
+                </li>
+                <li>
+                  Add minced garlic and sauté for 30 seconds until aromatic.
+                </li>
+                <li>
+                  Add thinly sliced leeks and cook until soft and slightly
+                  caramelized.
+                </li>
+                <li>
+                  Season with salt and black pepper, stir well, and remove from
+                  heat.
+                </li>
+                <li>
+                  Arrange the crispy beetroot and carrot balls on a serving
+                  plate.
+                </li>
+                <li>
+                  Top or serve alongside the warm sautéed leeks for garnish and
+                  extra flavor.
+                </li>
+                <li>
+                  Enjoy hot as a starter or side dish with dips of your choice.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Tomato Basil Risotto With Grilled Chicken</h2>
+            <div class="img">
+              <img
+                src="https://www.archanaskitchen.com/_next/image?url=https%3A%2F%2Fimages.archanaskitchen.com%2Fimages%2Frecipes%2Fworld-recipes%2Fcontinental-food-recipes%2FTomato_Basil_Rissoto_Topped_with_Grilled_Chicken_Leg_1_9b16f752fb.jpg&w=1920&q=90"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 1 cup Arborio rice</li>
+                <li>
+                  <input type="checkbox" /> 4 cups chicken or vegetable broth
+                  (kept warm)
+                </li>
+                <li><input type="checkbox" /> 2 tbsp olive oil</li>
+                <li><input type="checkbox" /> 1 small onion, finely chopped</li>
+                <li><input type="checkbox" /> 3 garlic cloves, minced</li>
+                <li><input type="checkbox" /> 1 cup canned crushed tomatoes</li>
+                <li><input type="checkbox" /> ½ cup cherry tomatoes, halved</li>
+                <li>
+                  <input type="checkbox" /> ½ cup dry white wine (optional)
+                </li>
+                <li><input type="checkbox" /> ½ cup grated Parmesan cheese</li>
+                <li><input type="checkbox" /> 2 tbsp butter</li>
+                <li>
+                  <input type="checkbox" /> ½ cup fresh basil leaves, chopped
+                </li>
+                <li>
+                  <input type="checkbox" /> Salt and black pepper, to taste
+                </li>
+                <li><input type="checkbox" /> 2 boneless chicken breasts</li>
+                <li>
+                  <input type="checkbox" /> 1 tbsp olive oil (for chicken)
+                </li>
+                <li><input type="checkbox" /> 1 tsp Italian seasoning</li>
+                <li>
+                  <input type="checkbox" /> Fresh basil sprigs for garnish
+                  (optional)
+                </li>
+              </ul>
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  Step 1: Season chicken breasts with olive oil, salt, pepper,
+                  and Italian seasoning.
+                </li>
+                <li>
+                  Step 2: Preheat a grill pan or outdoor grill to medium-high
+                  heat.
+                </li>
+                <li>
+                  Step 3: Grill chicken for 6–7 minutes per side, or until
+                  cooked through. Remove and rest before slicing.
+                </li>
+                <li>Step 4: In a saucepan, heat olive oil over medium heat.</li>
+                <li>Step 5: Add chopped onions and sauté until translucent.</li>
+                <li>Step 6: Stir in minced garlic and cook for 1 minute.</li>
+                <li>
+                  Step 7: Add Arborio rice and toast for 2 minutes, stirring
+                  constantly.
+                </li>
+                <li>
+                  Step 8: Pour in white wine (if using) and cook until absorbed.
+                </li>
+                <li>
+                  Step 9: Add crushed tomatoes and half the cherry tomatoes,
+                  stirring well.
+                </li>
+                <li>
+                  Step 10: Begin adding warm broth, one ladle at a time,
+                  stirring frequently until absorbed before adding more.
+                </li>
+                <li>
+                  Step 11: Continue this process until rice is creamy and
+                  tender, about 18–20 minutes.
+                </li>
+                <li>
+                  Step 12: Stir in butter, Parmesan cheese, and chopped basil.
+                  Adjust seasoning with salt and pepper.
+                </li>
+                <li>Step 13: Slice the grilled chicken into strips.</li>
+                <li>
+                  Step 14: Serve risotto on plates or bowls, top with grilled
+                  chicken slices, and garnish with fresh basil sprigs.
+                </li>
+                <li>
+                  Step 15: Optional: Drizzle with extra olive oil for enhanced
+                  flavor.
+                </li>
+                <li>
+                  Step 16: Enjoy your Tomato Basil Risotto with Grilled Chicken
+                  warm.
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="r-title">
+            <h1 class="card-title">Breakfast</h1>
+          </div>
+          <div class="r-card">
+            <h2>Chilli Cheese Toast</h2>
+            <div class="img">
+              <img
+                src="https://c.ndtvimg.com/2022-12/jf47fvm8_chilli-cheese-toast_625x300_15_December_22.jpg?im=FeatureCrop,algorithm=dnn,width=620,height=350"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 4 slices of bread</li>
+                <li>
+                  <input type="checkbox" /> 1 cup grated cheese (cheddar or
+                  mozzarella)
+                </li>
+                <li>
+                  <input type="checkbox" /> 2 green chilies (finely chopped)
+                </li>
+                <li>
+                  <input type="checkbox" /> 1 small onion (finely chopped)
+                </li>
+                <li><input type="checkbox" /> 1 tomato (finely chopped)</li>
+                <li><input type="checkbox" /> 2 tbsp butter</li>
+                <li><input type="checkbox" /> Salt to taste</li>
+                <li><input type="checkbox" /> Black pepper to taste</li>
+              </ul>
+              <h3>Procedure</h3>
+              <ol>
+                <li>Preheat the oven to 180°C (350°F).</li>
+                <li>
+                  In a bowl, mix grated cheese, chopped chilies, onion, and
+                  tomato.
+                </li>
+                <li>Add salt and black pepper to the mixture and mix well.</li>
+                <li>Spread butter on one side of each bread slice.</li>
+                <li>Place the buttered side down on a baking tray.</li>
+                <li>Top each slice with the cheese mixture evenly.</li>
+                <li>
+                  Bake in the preheated oven for about 10–15 minutes until the
+                  cheese melts and turns golden brown.
+                </li>
+                <li>
+                  Remove from the oven, cut into triangles, and serve hot.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Appe</h2>
+            <div class="img">
+              <img
+                src="https://www.potsandpans.in/cdn/shop/articles/20230817063935-egg-20appe.jpg?v=1692254382"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Ingredients</h3>
+              <ul>
+                <li><input type="checkbox" /> 1 cup rice flour</li>
+                <li>
+                  <input type="checkbox" /> ½ cup urad dal (soaked and ground)
+                </li>
+                <li><input type="checkbox" /> 1 tsp cumin seeds</li>
+                <li><input type="checkbox" /> 1 tsp mustard seeds</li>
+                <li>
+                  <input type="checkbox" /> 2 green chilies (finely chopped)
+                </li>
+                <li>
+                  <input type="checkbox" /> 1 small onion (finely chopped)
+                </li>
+                <li><input type="checkbox" /> Salt to taste</li>
+                <li><input type="checkbox" /> Water as needed</li>
+                <li><input type="checkbox" /> Oil for cooking</li>
+              </ul>
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  In a bowl, mix rice flour, urad dal paste, cumin, and mustard
+                  seeds.
+                </li>
+                <li>Add chopped green chilies, onion, and salt. Mix well.</li>
+                <li>Add water gradually to form a smooth batter.</li>
+                <li>Heat an appe pan and grease it with oil.</li>
+                <li>Pour a spoonful of batter into each cavity of the pan.</li>
+                <li>Cook on low heat until golden brown on both sides.</li>
+                <li>Serve hot with chutney or sambar.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="r-card">
+            <h2>Ragi Dosa</h2>
+            <div class="img">
+              <img
+                src="https://img.freepik.com/premium-photo/ragi-dosa-healthy-south-indian-breakfast-item-arranged-round-wooden-base-lined-with-banana-leaf-coconut-chutney-placed-beside-it_527904-1543.jpg"
+                alt=""
+              />
+            </div>
+            <div class="recipe">
+              <h3>Ingredients</h3>
+              <ul>
+                <li>
+                  <input type="checkbox" /> 1 cup ragi flour (finger millet)
+                </li>
+                <li><input type="checkbox" /> ½ cup rice flour</li>
+                <li><input type="checkbox" /> 1 tsp cumin seeds</li>
+                <li><input type="checkbox" /> 1 tsp mustard seeds</li>
+                <li>
+                  <input type="checkbox" /> 2 green chilies (finely chopped)
+                </li>
+                <li>
+                  <input type="checkbox" /> 1 small onion (finely chopped)
+                </li>
+                <li><input type="checkbox" /> Salt to taste</li>
+                <li><input type="checkbox" /> Water as needed</li>
+                <li><input type="checkbox" /> Oil for cooking</li>
+              </ul>
+              <h3>Procedure</h3>
+              <ol>
+                <li>
+                  In a bowl, mix ragi flour, rice flour, cumin, and mustard
+                  seeds.
+                </li>
+                <li>Add chopped green chilies, onion, and salt. Mix well.</li>
+                <li>Add water gradually to form a smooth batter.</li>
+                <li>Heat a non-stick pan and grease it with oil.</li>
+                <li>
+                  Pour a ladleful of batter onto the pan and spread it evenly.
+                </li>
+                <li>Cook on low heat until golden brown on both sides.</li>
+                <li>Serve hot with chutney or sambar.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </div>
+      <footer>
+        ©All Rights Reserverd 
+      </footer>
+    </div>
+  </body>
+</html>
